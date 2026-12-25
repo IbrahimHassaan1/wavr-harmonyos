@@ -1,0 +1,21 @@
+{
+  "string": [
+    { "name": "module_desc",          "value": "Wavr Music Module" },
+    { "name": "EntryAbility_desc",    "value": "Wavr Music Player" },
+    { "name": "EntryAbility_label",   "value": "Wavr" },
+    { "name": "perm_internet",        "value": "Required for streaming and downloading music" },
+    { "name": "perm_read_media",      "value": "Required to access downloaded music files" },
+    { "name": "perm_write_media",     "value": "Required to save downloaded music files" },
+    { "name": "perm_background",      "value": "Required to play music in the background" },
+    { "name": "perm_network",         "value": "Required to check network availability" },
+    { "name": "home",                 "value": "Home" },
+    { "name": "search",               "value": "Search" },
+    { "name": "library",              "value": "Library" },
+    { "name": "downloads",            "value": "Downloads" },
+    { "name": "settings",             "value": "Settings" },
+    { "name": "now_playing",          "value": "Now Playing" },
+    { "name": "liked_songs",          "value": "Liked Songs" },
+    { "name": "no_track",             "value": "Nothing playing" },
+    { "name": "search_hint",          "value": "Search or paste YouTube / Spotify link..." }
+  ]
+}

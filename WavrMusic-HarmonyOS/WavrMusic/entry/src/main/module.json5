@@ -1,0 +1,56 @@
+{
+  "module": {
+    "name": "entry",
+    "type": "entry",
+    "description": "$string:module_desc",
+    "mainElement": "EntryAbility",
+    "deviceTypes": ["phone", "tablet"],
+    "deliveryWithInstall": true,
+    "installationFree": false,
+    "pages": "$profile:main_pages",
+    "abilities": [
+      {
+        "name": "EntryAbility",
+        "srcEntry": "./ets/entryability/EntryAbility.ets",
+        "description": "$string:EntryAbility_desc",
+        "icon": "$media:icon",
+        "label": "$string:EntryAbility_label",
+        "startWindowIcon": "$media:icon",
+        "startWindowBackground": "$color:bg",
+        "exported": true,
+        "skills": [
+          {
+            "entities": ["entity.system.home"],
+            "actions": [
+              "action.system.home",
+              "ohos.want.action.sendData"
+            ]
+          }
+        ],
+        "backgroundModes": ["audioPlayback"]
+      }
+    ],
+    "requestPermissions": [
+      {
+        "name": "ohos.permission.INTERNET",
+        "reason": "$string:perm_internet"
+      },
+      {
+        "name": "ohos.permission.READ_MEDIA",
+        "reason": "$string:perm_read_media"
+      },
+      {
+        "name": "ohos.permission.WRITE_MEDIA",
+        "reason": "$string:perm_write_media"
+      },
+      {
+        "name": "ohos.permission.KEEP_BACKGROUND_RUNNING",
+        "reason": "$string:perm_background"
+      },
+      {
+        "name": "ohos.permission.ACCESS_NETWORK_STATE",
+        "reason": "$string:perm_network"
+      }
+    ]
+  }
+}
